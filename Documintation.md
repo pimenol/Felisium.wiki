@@ -57,31 +57,32 @@ When you find item in map, you can add to you bag. For use item click left mouse
 
 # How to play:
 
-CONTINUE - click to start game from last save.
+### NEW GAME - start new game.
+### CONTINUE - click to start game from last save.
+### QUIT - exit from game.
 
-QUIT - exit from game.
 ![Screenshot from 2023-05-23 15-12-21](https://github.com/lisityy/Felisium/assets/121680391/87c2701b-5fb2-4550-944a-e32ffd67befe)
 
-Start position:
+### Start position:
 ![Screenshot from 2023-05-23 15-13-46](https://github.com/lisityy/Felisium/assets/121680391/7aba50df-859b-4c2b-8835-5aae31dfb398)
 
-Add object to bag:
+### Add object to bag:
 
 ![IMG_20230523_152059_094](https://github.com/lisityy/Felisium/assets/121680391/8b5a7286-6f63-4294-a8cd-fec773f7e650)
 
-Attacking enemy:
+### Attacking enemy:
 
 ![IMG_20230523_152102_462](https://github.com/lisityy/Felisium/assets/121680391/628e4656-80a5-40e2-98cd-876b0a6536ae)
 
-Save cats to box:
+### Save cats to box:
 
 ![IMG_20230523_152105_281](https://github.com/lisityy/Felisium/assets/121680391/98d4be69-4f8d-447d-b2c8-9467c762985f)
 ![IMG_20230523_152113_373](https://github.com/lisityy/Felisium/assets/121680391/c081ab0b-12ad-4499-8115-4f12c402f7cf)
 
-Pause:
+### Pause:
 ![IMG_20230523_152117_322](https://github.com/lisityy/Felisium/assets/121680391/dfba4c88-9648-4241-83eb-950485d06725)
 
-Game Over:
+### Game Over:
 ![IMG_20230523_152114_751](https://github.com/lisityy/Felisium/assets/121680391/5a64cc76-aeeb-4d67-bbf5-ef21a1f3f24b)
 
 ## Diagram of java files for a programmer.
@@ -89,4 +90,4 @@ Game Over:
 ![Screenshot from 2023-05-23 15-37-34](https://github.com/lisityy/Felisium/assets/121680391/c8277adf-b00b-4dff-abce-2646ba5513ba)
 
 
-:coffee: [**Code is here**]()
+:coffee: [**Code is here**](https://github.com/lisityy/Felisium.git)
